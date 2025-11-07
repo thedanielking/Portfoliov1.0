@@ -13,6 +13,11 @@ light.addEventListener("click", ()=>{
     light.classList.add("active");
 })
 
+// 
+
+
+
+
 
 
 

@@ -26,6 +26,7 @@
     --backdrop-color: rgba(255, 255, 255, 0.1);
     
     --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.2);
+    --shadow-mm: 0px 5px 5px rgb(224, 242, 254);
     --shadow-md: 0px 0.6rem 2.4rem rgba(0, 0, 0, 0.062);
     --shadow-lg: 0px 5px 5px rgba(0, 0, 0, 0.12);
     
@@ -62,7 +63,9 @@
 
     --backdrop-color: rgba(0, 0, 0, 0.3);
 
+
     --shadow-sm: 0 1px 1px rgba(255, 255, 255, 0.2);
+    --shadow-mm: 0px 5px 5px rgba(3, 134, 204, 0.842);
     --shadow-md: 0px 0.6rem 2.4rem rgba(0, 0, 0, 0.3);
     --shadow-lg: 0 2.4rem 3.2rem rgba(0, 0, 0, 0.4);
 
@@ -249,7 +252,13 @@ nav{
         padding: .25rem 1rem;
         border-radius: 25px;
         color: var(--color-white);
+        cursor: pointer;
+
     }
+    button:hover{
+        transform: translateY(-2px);
+        transition: all .5s ease-in-out;
+     }
 }
 
 @media (min-width: 720px){
@@ -417,6 +426,7 @@ nav{
             border-radius: 7px;
             overflow: hidden;
             height: 200px;
+            /* border: 1px solid; */
 
             & img{
                 width: 100%;
@@ -452,21 +462,34 @@ nav{
                 display: flex;
                 gap: 1rem;
 
+                & a{
+                    text-decoration: none;
+                    color: var(--text-color);
+                }
+
                 & div{
                     display: flex;
                     gap: .5rem;
                     align-items: center;
                     padding: .25rem 1rem;
+                    cursor: pointer;
                 }
 
                 & .githubLink{
-                    border: 1px solid var(--color-grey-900);
+                    /* border: 1px solid var(--color-grey-900); */
                     color: var(--color-grey-900);
                     border-radius: 20px;
+                    box-shadow: var(--shadow-mm);
+                    padding: 5px 10px;
 
                     & svg{
                         width: 20px;
                     }
+                }
+
+                & .githubLink:hover{
+                    transform: translateY(-2px);
+                    transition: all .5s ease-in-out;
                 }
             }
         }
@@ -552,6 +575,11 @@ nav{
             /* border: 1px solid var(--color-grey-400); */
             border-radius: 5px;
             box-shadow: var(--shadow-sm);
+
+            & a{
+                text-decoration: none;
+                color: var(--text-color);
+            }
 
             & svg{
                 width: 20px;
@@ -660,6 +688,10 @@ nav{
             color: var(--color-grey-900);
         }
 
+        & a{
+            text-decoration: none;
+        }
+
         & div{
             display: flex;
             gap: 5px;
@@ -704,6 +736,7 @@ nav{
             width: fit-content;
             padding: .25rem 1rem;
             border-radius: 25px;
+            cursor: pointer;
         }
     }
 }

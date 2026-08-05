@@ -417,7 +417,7 @@ nav{
         gap: 2rem;
 
        & .project{
-        max-width: 300px;
+        max-width: 320px;
         display: flex;
         flex-direction: column;
         gap: 1.5rem;
